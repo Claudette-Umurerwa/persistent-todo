@@ -1,0 +1,64 @@
+/* Task form layout */
+.task-form {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+/* Input field */
+.task-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 15px;
+  border: 1px solid #e5ddf5;
+  border-radius: 9px;
+  outline: none;
+  background: #fcfbff;
+  color: #393047;
+  font-size: 14px;
+  transition: all 0.3s ease;
+}
+
+/* Input focus effect */
+.task-form input:focus {
+  border-color: #7c3aed;
+  box-shadow: 0 0 0 3px rgba(124, 58, 237, 0.12);
+  background: #ffffff;
+}
+
+/* Placeholder */
+.task-form input::placeholder {
+  color: #aaa2b8;
+}
+
+/* Add task button */
+.task-form button {
+  white-space: nowrap;
+  background: #7c3aed;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 9px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+/* Hover effect */
+.task-form button:hover {
+  background: #5b21b6;
+  transform: translateY(-2px);
+}
+
+/* Mobile layout */
+@media (max-width: 600px) {
+  .task-form {
+    flex-direction: column;
+  }
+
+  .task-form button {
+    width: 100%;
+  }
+}
